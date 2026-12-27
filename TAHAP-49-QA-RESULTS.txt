@@ -1,0 +1,11 @@
+TAHAP 49 FINAL QA
+Release verifier: 11/11 PASS
+Feature tests selected: 14/14 PASS
+Node syntax checks: PASS
+Asset manifest paths: PASS
+3D GLB inventory/header: PASS (28)
+Android HTML parity: PASS
+ZIP integrity: pending final archive check
+Server social/multiplayer suites: BLOCKED - incomplete ws dependency (wrapper.mjs missing); npm ci timed out in current environment
+APK build / physical Android QA: NOT RUN
+Release status: automated core checks passed; server dependency and device QA remain outstanding
