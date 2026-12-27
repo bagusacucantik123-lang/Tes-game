@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const android=fs.readFileSync(new URL('../android-web/index.html',import.meta.url),'utf8');
+const sw=fs.readFileSync(new URL('../sw-v106.js',import.meta.url),'utf8');
+test('offline status UI and online/offline listeners are present',()=>{assert.match(html,/wgm-offline-status-v106/);assert.match(html,/addEventListener\('online'/);assert.match(html,/addEventListener\('offline'/);});
+test('save storage probe uses isolated temporary key and cleans it up',()=>{assert.match(html,/wgm_storage_probe_v106/);assert.match(html,/localStorage\.removeItem\(k\)/);assert.match(html,/wgmOfflineRecoveryV106/);});
+test('service worker uses secure-origin registration guard',()=>{assert.match(html,/location\.protocol==='https:'/);assert.match(html,/sw-v106\.js/);});
+test('service worker provides cache-first fallback on network failure',()=>{assert.match(sw,/caches\.match\(request\)/);assert.match(sw,/request\.mode==='navigate'\s*\? caches\.match\('\.\/index\.html'\)/);});
+test('Android WebView entry remains synchronized and SW copied',()=>{assert.equal(android,html);assert.equal(fs.readFileSync(new URL('../android-web/sw-v106.js',import.meta.url),'utf8'),sw);});

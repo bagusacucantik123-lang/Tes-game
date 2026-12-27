@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+const root = path.resolve(new URL('..', import.meta.url).pathname);
+const social = fs.readFileSync(path.join(root, 'server/social.mjs'), 'utf8');
+const server = fs.readFileSync(path.join(root, 'server/server.mjs'), 'utf8');
+const client = fs.readFileSync(path.join(root, 'js/mp-client.js'), 'utf8');
+const ui = fs.readFileSync(path.join(root, 'js/mp-social.js'), 'utf8');
+test('social handler dispatch uses own-property allowlist', () => assert.match(social, /Object\.hasOwn\(handlers, m\?\.type\)/));
+test('friend requests and friend list have bounded capacity', () => { assert.match(social, /requests\.length < 50/); assert.match(social, /friends\.length >= 100/); });
+test('room join enforces lock, invite and max member capacity', () => { assert.match(social, /r\.locked && !r\.invited\.has\(id\)/); assert.match(social, /r\.members\.length >= r\.max/); });
+test('PvP start requires owner, two online players and synced monster roster', () => { assert.match(social, /r\.owner !== id/); assert.match(social, /r\.members\.length !== 2/); assert.match(social, /r\.members\.some\(\(m\) => !online\.has\(m\)\)/); assert.match(social, /Kedua pemain harus menyinkronkan minimal satu monster/); });
+test('battle turn and action are server-validated', () => { assert.match(social, /b\.activePlayer !== id/); assert.match(social, /\['attack','guard','skill'\]\.includes\(m\.action\)/); });
+test('market rejects own listing, insufficient balance and duplicate UID', () => { assert.match(social, /item\.seller === id/); assert.match(social, /wallet\(id\) < item\.price/); assert.match(social, /UID monster sudah ada di akun pembeli/); });
+test('server and client expose WebSocket flow and reconnect handling', () => { assert.match(server, /WebSocketServer/); assert.match(client, /reconnect|Terputus/i); assert.match(ui, /friend_add|room_create/); });
