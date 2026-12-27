@@ -1,0 +1,10 @@
+CHECKPOINT 14 QA RESULTS
+JavaScript inline syntax: PASS (node --check; 4 script blocks)
+Asset manifest JSON: PASS
+Manifest asset paths: 65 checked, 0 missing
+Companion UI/actions/3D hooks: PASS (static source integration)
+Save key/version compatibility: PASS (unchanged; additive companion field)
+Chromium headless: TIMEOUT — browser/WebGL runtime not verified
+Interactive save/load: NOT RUN
+Android physical device/FPS/memory: NOT RUN
+APK build: NOT BUILT

@@ -1,0 +1,7 @@
+Inline JavaScript syntax: PASS (4 scripts)
+Save key/version compatibility: PASS (v1 unchanged)
+World activity UI/functions: PASS
+Asset references checked: 64; missing: 0
+Asset path check: PASS
+Browser runtime/WebGL: NOT RUN
+Android build/device performance: NOT RUN

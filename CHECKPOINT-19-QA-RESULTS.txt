@@ -1,0 +1,14 @@
+CHECKPOINT 19 — QA RESULTS
+
+PASS
+- Inline JavaScript syntax checked with node --check.
+- Manifest JSON valid.
+- All manifest asset paths exist.
+- Element matchup, critical hit, defensive AI, and combat history hooks present.
+- Legacy save key and save version unchanged.
+- ZIP integrity verified.
+
+NOT VERIFIED / NOT TESTED
+- Live browser / WebGL interactions.
+- Android physical-device touch, FPS, and memory.
+- APK build.

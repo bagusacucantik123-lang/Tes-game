@@ -1,0 +1,17 @@
+CHECKPOINT 18 — QA RESULTS
+
+PASS
+- JavaScript syntax: node --check (1 inline application script).
+- Manifest JSON: valid.
+- Manifest asset references scanned: 66; missing: 0.
+- Turn-based action handlers present: attack, skill, guard, ultimate.
+- AI response and HP-based terminal outcome statically verified.
+- Timer-based automatic HP drain removed.
+- Random background arena auto-start removed.
+- Legacy save key warnetGachaMonster3D_save_v1 retained; save version unchanged.
+- Full project ZIP integrity: verified.
+
+NOT VERIFIED / NOT TESTED
+- Chromium runtime and live browser interactions not verified.
+- Android physical-device touch, FPS, and memory not tested.
+- APK not built.

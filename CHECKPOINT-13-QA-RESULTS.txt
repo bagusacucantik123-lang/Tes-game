@@ -1,0 +1,11 @@
+CHECKPOINT 13 QA RESULTS
+JavaScript syntax (inline script): PASS
+Asset manifest JSON: PASS
+Manifest asset paths: 65 checked, 0 missing
+NPC UI/raycast integration markers: PASS (static)
+Save key/version compatibility: PASS (unchanged; additive state field)
+ZIP integrity: PASS (unzip -t)
+Chromium headless runtime: TIMEOUT — not verified
+Interactive save/load: NOT RUN
+Android device/WebGL performance: NOT RUN
+APK build: NOT BUILT

@@ -1,0 +1,7 @@
+Inline script checks: 1
+Script 0: PASS
+
+Manifest JSON PASS; top-level type=dict
+
+Asset manifest references checked: 70; missing: 0
+Asset path check: PASS

@@ -1,0 +1,10 @@
+{
+  "appId": "id.warnet.gachamonster3d",
+  "appName": "Warnet Gacha Monster 3D",
+  "webDir": "android-web",
+  "backgroundColor": "#0f172a",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}

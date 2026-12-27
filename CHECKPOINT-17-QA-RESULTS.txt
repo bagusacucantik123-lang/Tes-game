@@ -1,0 +1,16 @@
+CHECKPOINT 17 — QA RESULTS
+
+PASS
+- JavaScript syntax: node --check (1 inline application script).
+- Asset manifest JSON: valid.
+- Asset manifest: 65 unique paths, 0 missing.
+- Main HTML asset references: 64 references, 0 missing.
+- Legacy save key: warnetGachaMonster3D_save_v1 retained; save version unchanged.
+- 3v3 team snapshots, six-model arena manager, HP panel, switch/target handlers: static checks passed.
+- ZIP archive integrity: verified after packaging.
+
+NOT VERIFIED / NOT TESTED
+- Chromium headless runtime: timed out after 20 seconds; no DOM output. Therefore browser interaction/runtime is not claimed as passed.
+- Android device rendering, touch behavior, FPS, and memory: not tested on physical device.
+- APK: not built.
+- Full gameplay balance and manual skill interaction in a live match: requires in-browser/device playtest.

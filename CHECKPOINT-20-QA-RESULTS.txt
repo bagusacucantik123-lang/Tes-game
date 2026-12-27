@@ -1,0 +1,14 @@
+CHECKPOINT 20 — QA RESULTS
+
+PASS
+- Inline JavaScript syntax checked with node --check.
+- Manifest JSON valid.
+- All manifest asset paths exist.
+- Elemental VFX, ultimate burst, AI counter VFX, and outcome banner hooks present.
+- Legacy save key/version unchanged.
+- ZIP integrity verified.
+
+NOT VERIFIED / NOT TESTED
+- Live browser / WebGL interactions.
+- Android physical-device touch, FPS, and memory.
+- APK build.
