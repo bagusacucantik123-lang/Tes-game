@@ -1,0 +1,13 @@
+PASS | Package metadata | package.json metadata
+PASS | Capacitor config | appId/webDir
+PASS | Android web entrypoint parity
+PASS | Checkpoint 36 baseline archive preserved
+PASS | Checkpoint 36 baseline remains distinct from updated release
+PASS | Asset manifest paths
+PASS | 3D model manifest inventory | manifest 28; files 28
+PASS | GLB container headers
+PASS | Inline JavaScript syntax | 1 inline scripts; 
+PASS | Legacy save key preserved
+PASS | Release documentation present
+
+11/11 checks passed.
