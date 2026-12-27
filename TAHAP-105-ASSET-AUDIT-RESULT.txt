@@ -1,0 +1,41 @@
+PASS | Android web entrypoint | 436163 bytes
+INFO | Web payload total | 6.85 MiB
+INFO | Asset payload | 6.43 MiB across 111 files
+INFO | Payload by extension
+  .webp: 5.69 MiB
+  .glb: 0.69 MiB
+  .json: 0.04 MiB
+  .md: 0.01 MiB
+  .js: 0.01 MiB
+INFO | Potentially unreferenced files | 42 (review only; manifest/dynamic loading may reference them)
+  android-web/assets/asset-manifest.json
+  android-web/assets/capsules/basic_beast_capsule_generated.webp
+  android-web/assets/environment/cybercafe_gacha_interior.webp
+  android-web/assets/models/mesh-manifest.json
+  android-web/assets/thumbnails/aqua_flora_capsule.webp
+  android-web/assets/thumbnails/arena_overdrive_serum.webp
+  android-web/assets/thumbnails/basic_beast_capsule.webp
+  android-web/assets/thumbnails/basic_beast_capsule_generated.webp
+  android-web/assets/thumbnails/cybercafe_gacha_interior.webp
+  android-web/assets/thumbnails/dragon_steak.webp
+  android-web/assets/thumbnails/electrical_mcb_panel.webp
+  android-web/assets/thumbnails/element_earth.webp
+  android-web/assets/thumbnails/element_fire.webp
+  android-web/assets/thumbnails/element_nature.webp
+  android-web/assets/thumbnails/element_volt.webp
+  android-web/assets/thumbnails/element_water.webp
+  android-web/assets/thumbnails/evolution_berry.webp
+  android-web/assets/thumbnails/evolved_dragon_stage_1.webp
+  android-web/assets/thumbnails/evolved_dragon_stage_2.webp
+  android-web/assets/thumbnails/fiber_turbo_router.webp
+  android-web/assets/thumbnails/gacha_display_shelf.webp
+  android-web/assets/thumbnails/gacha_lucky_charm.webp
+  android-web/assets/thumbnails/gaming_pc_setup.webp
+  android-web/assets/thumbnails/monster_battle_table.webp
+  android-web/assets/thumbnails/mythic_dragon_capsule.webp
+  android-web/assets/thumbnails/npc_enforcer.webp
+  android-web/assets/thumbnails/npc_gacha_collector.webp
+  android-web/assets/thumbnails/npc_gamer.webp
+  android-web/assets/thumbnails/npc_mischievous_kid.webp
+  android-web/assets/thumbnails/rarity_common.webp
+NOTE | This audit does not delete or recompress assets; dynamic references must be verified before removal.

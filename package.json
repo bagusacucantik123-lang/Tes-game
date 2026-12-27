@@ -1,1 +1,29 @@
-{"name":"wgm-server","version":"2.0.0-t37","private":true,"type":"module","scripts":{"start":"node server.mjs"},"dependencies":{"ws":"8.18.0"}}
+{
+  "name": "warnet-gacha-monster-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WARNET GACHA MONSTER 3D - Android wrapper via Capacitor",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android",
+    "android:run": "cap run android",
+    "android:build:debug": "node scripts/android-build.mjs debug",
+    "android:build:release": "node scripts/android-build.mjs release",
+    "verify:release": "node scripts/verify-release.mjs",
+    "test:install": "npm ci --prefix server",
+    "test": "node scripts/run-tests.mjs",
+    "android:doctor": "node scripts/android-preflight.mjs",
+    "test:core": "node scripts/test-suite-health.mjs",
+    "test:full": "npm test",
+    "test:core:only": "node scripts/test-suite-health.mjs --core-only",
+    "test:dependency:recover": "node scripts/test-dependency-recovery.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.1",
+    "@capacitor/core": "8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.1"
+  }
+}

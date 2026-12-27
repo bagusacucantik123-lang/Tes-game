@@ -1,0 +1,3 @@
+# Tahap 122 Implementation Notes
+
+Customer Relationship Manager (CRM) builds on the Tahap 121 cumulative project. At daily close, it aggregates the previous seven days of complaint records, identifies low-satisfaction profiles and currently active high-spend profiles, and writes a non-cash service plan for the next day. Severe/open complaints drive an urgent recovery plan; low satisfaction drives recovery; otherwise active high-value profiles drive retention guidance. The panel is added to the existing daily report and state-backed history is capped at 60 records. No existing customer rewards or economy calculations are replaced.

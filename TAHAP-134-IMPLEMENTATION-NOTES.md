@@ -1,0 +1,1 @@
+Tahap 134: Seasonal NPC story arcs empat musim dengan pilihan per season/cycle; hadiah setelah lima kunjungan musim. Community Album lima memorabilia unlock berdasarkan quest claims/visits dan klaim satu kali. Grand Mythic Festival membutuhkan 50 request claims serta 4 koleksi album, memberi hadiah uang/reputasi sekali. Data aditif di worldActivities; save lama dipertahankan.

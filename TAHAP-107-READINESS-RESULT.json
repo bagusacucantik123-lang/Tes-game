@@ -1,0 +1,70 @@
+{
+  "stage": 107,
+  "title": "Release Candidate & QA Readiness",
+  "generatedAt": "2026-12-18T03:57:10.115Z",
+  "checks": [
+    {
+      "name": "Package metadata",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Capacitor config",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Release verification script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Android preflight script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Automated test runner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Main HTML entrypoint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Android WebView entrypoint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "HTML entrypoint parity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Stage 106 offline recovery tests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Release report/checklist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Main HTML non-empty",
+      "ok": true,
+      "detail": "bytes=438048"
+    },
+    {
+      "name": "No merge conflict markers",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 12,
+  "failed": 0,
+  "sha256": "f30ea207fbdb8128aafbaa3be6a3a405d6b5a7f37ed329951ceb0465329e4101"
+}
