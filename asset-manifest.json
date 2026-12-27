@@ -1,0 +1,753 @@
+{
+  "project": "Warnet & Gacha Monster Shop Simulator 3D",
+  "version": "checkpoint-5-asset-integration",
+  "assets": [
+    {
+      "id": "basic_beast_capsule",
+      "name": "Basic Beast Capsule",
+      "category": "capsules",
+      "rarity": "Common",
+      "variant": "Base",
+      "file": "assets/capsules/basic_beast_capsule.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model placed as capsule display; PNG retained for UI fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/gacha_capsule_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "aqua_flora_capsule",
+      "name": "Aqua Flora Capsule",
+      "category": "capsules",
+      "rarity": "Rare",
+      "variant": "Base",
+      "file": "assets/capsules/aqua_flora_capsule.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model placed as capsule display; PNG retained for UI fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/aqua_flora_capsule_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "shadow_storm_capsule",
+      "name": "Shadow Storm Capsule",
+      "category": "capsules",
+      "rarity": "Epic",
+      "variant": "Base",
+      "file": "assets/capsules/shadow_storm_capsule.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model placed as capsule display; PNG retained for UI fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/shadow_storm_capsule_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "mythic_dragon_capsule",
+      "name": "Mythic Dragon Capsule",
+      "category": "capsules",
+      "rarity": "Legendary",
+      "variant": "Base",
+      "file": "assets/capsules/mythic_dragon_capsule.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model placed as capsule display; PNG retained for UI fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/mythic_dragon_capsule_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "rock_monster_normal",
+      "name": "Rock Monster Normal",
+      "category": "monsters",
+      "rarity": "Common",
+      "variant": "Normal",
+      "file": "assets/monsters/rock_monster_normal.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model selected by showcase variant/evolution stage; material variant treatment applied",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/rock_monster_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "rock_monster_foil",
+      "name": "Rock Monster Foil",
+      "category": "monsters",
+      "rarity": "Common",
+      "variant": "Foil",
+      "file": "assets/monsters/rock_monster_foil.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model selected by showcase variant/evolution stage; material variant treatment applied",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/rock_monster_foil_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "rock_monster_holo",
+      "name": "Rock Monster Holo",
+      "category": "monsters",
+      "rarity": "Common",
+      "variant": "Holo",
+      "file": "assets/monsters/rock_monster_holo.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model selected by showcase variant/evolution stage; material variant treatment applied",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/rock_monster_holo_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "evolved_dragon_stage_1",
+      "name": "Evolved Dragon Stage 1",
+      "category": "monsters",
+      "rarity": "Epic",
+      "variant": "Stage I",
+      "file": "assets/monsters/evolved_dragon_stage_1.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model selected by showcase variant/evolution stage; material variant treatment applied",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/evolved_dragon_stage_1_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "evolved_dragon_stage_2",
+      "name": "Evolved Dragon Stage 2",
+      "category": "monsters",
+      "rarity": "Legendary",
+      "variant": "Stage II",
+      "file": "assets/monsters/evolved_dragon_stage_2.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model selected by showcase variant/evolution stage; material variant treatment applied",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/evolved_dragon_stage_2_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "dragon_steak",
+      "name": "Dragon Steak",
+      "category": "food",
+      "rarity": "Common",
+      "variant": "Food",
+      "file": "assets/food/dragon_steak.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/dragon_steak_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "evolution_berry",
+      "name": "Evolution Berry",
+      "category": "food",
+      "rarity": "Rare",
+      "variant": "Food",
+      "file": "assets/food/evolution_berry.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/evolution_berry_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "gacha_lucky_charm",
+      "name": "Gacha Lucky Charm",
+      "category": "items",
+      "rarity": "Rare",
+      "variant": "Boost",
+      "file": "assets/items/gacha_lucky_charm.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/gacha_lucky_charm_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "viral_promo_banner",
+      "name": "Viral Promo Banner",
+      "category": "items",
+      "rarity": "Rare",
+      "variant": "Promo",
+      "file": "assets/items/viral_promo_banner.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/viral_promo_banner_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "arena_overdrive_serum",
+      "name": "Arena Overdrive Serum",
+      "category": "items",
+      "rarity": "Epic",
+      "variant": "Boost",
+      "file": "assets/items/arena_overdrive_serum.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/arena_overdrive_serum_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "fiber_turbo_router",
+      "name": "Fiber Turbo Router",
+      "category": "items",
+      "rarity": "Epic",
+      "variant": "Network",
+      "file": "assets/items/fiber_turbo_router.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Three.js scene as cached transparent billboard; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "npc_gamer",
+      "name": "Npc Gamer",
+      "category": "npcs",
+      "rarity": null,
+      "variant": "Gamer",
+      "file": "assets/npcs/npc_gamer.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model used for NPC world characters; separated body-part meshes support simple walk articulation",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/npc_gamer.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "npc_gacha_collector",
+      "name": "Npc Gacha Collector",
+      "category": "npcs",
+      "rarity": null,
+      "variant": "Collector",
+      "file": "assets/npcs/npc_gacha_collector.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model used for NPC world characters; separated body-part meshes support simple walk articulation",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/npc_gacha_collector.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "npc_mischievous_kid",
+      "name": "Npc Mischievous Kid",
+      "category": "npcs",
+      "rarity": null,
+      "variant": "Kid",
+      "file": "assets/npcs/npc_mischievous_kid.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model used for NPC world characters; separated body-part meshes support simple walk articulation",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/npc_mischievous_kid.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "npc_enforcer",
+      "name": "Npc Enforcer",
+      "category": "npcs",
+      "rarity": null,
+      "variant": "Enforcer",
+      "file": "assets/npcs/npc_enforcer.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB model used for NPC world characters; separated body-part meshes support simple walk articulation",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/npc_enforcer.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "gaming_pc_setup",
+      "name": "Gaming Pc Setup",
+      "category": "props",
+      "rarity": null,
+      "variant": "PC Setup",
+      "file": "assets/props/gaming_pc_setup.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/gaming_pc_setup_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "gacha_display_shelf",
+      "name": "Gacha Display Shelf",
+      "category": "props",
+      "rarity": null,
+      "variant": "Display",
+      "file": "assets/props/gacha_display_shelf.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/gacha_display_shelf_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "monster_battle_table",
+      "name": "Monster Battle Table",
+      "category": "props",
+      "rarity": null,
+      "variant": "Arena Table",
+      "file": "assets/props/monster_battle_table.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/monster_battle_table_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "wall_ac",
+      "name": "Wall Ac",
+      "category": "props",
+      "rarity": null,
+      "variant": "Cooling",
+      "file": "assets/props/wall_ac.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/wall_ac_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "electrical_mcb_panel",
+      "name": "Electrical Mcb Panel",
+      "category": "props",
+      "rarity": null,
+      "variant": "Electrical",
+      "file": "assets/props/electrical_mcb_panel.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "GLB polygon model available and instantiated as a world prop where applicable; PNG retained for UI/fallback",
+      "source": "Asset Concept Sheet 1",
+      "meshFile": "assets/models/electrical_mcb_mesh.glb",
+      "meshStatus": "GLB polygon mesh generated and structurally validated"
+    },
+    {
+      "id": "cybercafe_gacha_interior",
+      "name": "Cybercafe Gacha Interior",
+      "category": "environment",
+      "rarity": null,
+      "variant": "Combined Interior",
+      "file": "assets/environment/cybercafe_gacha_interior.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "exported as a combined interior concept reference; not used as a scene plane because it would obscure the live interactive 3D environment; separate cybercafe, gacha-shop and arena scene meshes remain a future environment-art task",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "rarity_common",
+      "name": "Rarity Common",
+      "category": "ui",
+      "rarity": "Common",
+      "variant": "Badge",
+      "file": "assets/ui/rarity_common.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Monsterdex inventory, showcase, champion and gacha-result UI as rarity badge; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "rarity_rare",
+      "name": "Rarity Rare",
+      "category": "ui",
+      "rarity": "Rare",
+      "variant": "Badge",
+      "file": "assets/ui/rarity_rare.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Monsterdex inventory, showcase, champion and gacha-result UI as rarity badge; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "rarity_epic",
+      "name": "Rarity Epic",
+      "category": "ui",
+      "rarity": "Epic",
+      "variant": "Badge",
+      "file": "assets/ui/rarity_epic.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Monsterdex inventory, showcase, champion and gacha-result UI as rarity badge; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "rarity_legendary",
+      "name": "Rarity Legendary",
+      "category": "ui",
+      "rarity": "Legendary",
+      "variant": "Badge",
+      "file": "assets/ui/rarity_legendary.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Monsterdex inventory, showcase, champion and gacha-result UI as rarity badge; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "variant_normal",
+      "name": "Variant Normal",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Normal Badge",
+      "file": "assets/ui/variant_normal.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Monsterdex inventory, showcase, champion and gacha-result UI as variant badge; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "variant_foil",
+      "name": "Variant Foil",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Foil Badge",
+      "file": "assets/ui/variant_foil.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Monsterdex inventory, showcase, champion and gacha-result UI as variant badge; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "variant_holo",
+      "name": "Variant Holo",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Holo Badge",
+      "file": "assets/ui/variant_holo.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in Monsterdex inventory, showcase, champion and gacha-result UI as variant badge; visual-only",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "element_earth",
+      "name": "Element Earth",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Earth",
+      "file": "assets/ui/element_earth.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in monster metadata UI where the game element has a matching exported icon; unmatched elements retain text fallback",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "element_water",
+      "name": "Element Water",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Water",
+      "file": "assets/ui/element_water.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in monster metadata UI where the game element has a matching exported icon; unmatched elements retain text fallback",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "element_nature",
+      "name": "Element Nature",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Nature",
+      "file": "assets/ui/element_nature.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in monster metadata UI where the game element has a matching exported icon; unmatched elements retain text fallback",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "element_volt",
+      "name": "Element Volt",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Volt",
+      "file": "assets/ui/element_volt.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in monster metadata UI where the game element has a matching exported icon; unmatched elements retain text fallback",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "element_fire",
+      "name": "Element Fire",
+      "category": "ui",
+      "rarity": null,
+      "variant": "Fire",
+      "file": "assets/ui/element_fire.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent (source alpha retained)",
+      "integrationStatus": "integrated in monster metadata UI where the game element has a matching exported icon; unmatched elements retain text fallback",
+      "source": "Asset Concept Sheet 1"
+    },
+    {
+      "id": "basic_beast_capsule_generated",
+      "name": "Basic Beast Capsule (Generated Isolated Variant)",
+      "category": "capsules",
+      "rarity": "Common",
+      "variant": "Generated",
+      "file": "assets/capsules/basic_beast_capsule_generated.webp",
+      "resolution": "1024x1024",
+      "format": "PNG",
+      "background": "transparent alpha",
+      "integrationStatus": "exported and catalogued; not yet connected to a gameplay/UI slot",
+      "source": "Generated individual image"
+    }
+  ],
+  "3d_models": {
+    "format": "GLB / glTF 2.0",
+    "directory": "assets/models/",
+    "models": [
+      {
+        "file": "assets/models/electrical_mcb_mesh.glb",
+        "name": "Electrical Mcb Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 6,
+        "vertex_count": 45,
+        "triangle_count": 66,
+        "bounds_m": [
+          [
+            -0.11258330196142197,
+            -0.3499999940395355,
+            -0.027499999850988388
+          ],
+          [
+            0.800000011920929,
+            1.0499999523162842,
+            0.23499999940395355
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/fiber_turbo_router_mesh.glb",
+        "name": "Fiber Turbo Router Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 4,
+        "vertex_count": 32,
+        "triangle_count": 48,
+        "bounds_m": [
+          [
+            -0.08002784103155136,
+            0.02500000037252903,
+            -0.14000000059604645
+          ],
+          [
+            1.0,
+            0.9014696478843689,
+            0.6499999761581421
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/gacha_capsule_mesh.glb",
+        "name": "Gacha Capsule Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 6,
+        "vertex_count": 1298,
+        "triangle_count": 2572,
+        "bounds_m": [
+          [
+            -0.7799999713897705,
+            -0.8999999761581421,
+            -0.7200000286102295
+          ],
+          [
+            0.7799999713897705,
+            0.9800000190734863,
+            0.7900000214576721
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/gacha_display_shelf_mesh.glb",
+        "name": "Gacha Display Shelf Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 17,
+        "vertex_count": 442,
+        "triangle_count": 816,
+        "bounds_m": [
+          [
+            -0.3799999952316284,
+            -1.034999966621399,
+            0.009999999776482582
+          ],
+          [
+            2.0999999046325684,
+            2.875,
+            0.6299999952316284
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/gaming_pc_setup_mesh.glb",
+        "name": "Gaming Pc Setup Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 11,
+        "vertex_count": 242,
+        "triangle_count": 440,
+        "bounds_m": [
+          [
+            -0.35499998927116394,
+            -0.41999998688697815,
+            -0.09000000357627869
+          ],
+          [
+            2.200000047683716,
+            1.4299999475479126,
+            1.100000023841858
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/legendary_dragon_mesh.glb",
+        "name": "Legendary Dragon Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 20,
+        "vertex_count": 1311,
+        "triangle_count": 2538,
+        "bounds_m": [
+          [
+            -1.3799999952316284,
+            -0.05999999865889549,
+            -1.7300000190734863
+          ],
+          [
+            1.4176955223083496,
+            2.785984516143799,
+            0.7300000190734863
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/monster_battle_table_mesh.glb",
+        "name": "Monster Battle Table Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 11,
+        "vertex_count": 668,
+        "triangle_count": 1292,
+        "bounds_m": [
+          [
+            -1.5499999523162842,
+            -0.04500000178813934,
+            -1.25
+          ],
+          [
+            1.5499999523162842,
+            0.6050000190734863,
+            1.25
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/rock_monster_mesh.glb",
+        "name": "Rock Monster Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 16,
+        "vertex_count": 1253,
+        "triangle_count": 2442,
+        "bounds_m": [
+          [
+            -0.7200000286102295,
+            -0.4300000071525574,
+            -0.5799999833106995
+          ],
+          [
+            0.75,
+            2.4000000953674316,
+            0.7200000286102295
+          ]
+        ],
+        "validated": true
+      },
+      {
+        "file": "assets/models/wall_ac_mesh.glb",
+        "name": "Wall Ac Mesh",
+        "status": "mesh_generated",
+        "android_target": true,
+        "mesh_count": 3,
+        "vertex_count": 24,
+        "triangle_count": 36,
+        "bounds_m": [
+          [
+            -0.20999999344348907,
+            -0.004999999888241291,
+            -0.08749999850988388
+          ],
+          [
+            2.0,
+            0.550000011920929,
+            0.41999998688697815
+          ]
+        ],
+        "validated": true
+      }
+    ]
+  },
+  "modelManifest": "assets/models/mesh-manifest.json",
+  "modelCount": 28,
+  "integrationNote": "Model integration is a visual layer. Existing gameplay state, economy, interaction handlers and save data remain the source of truth."
+}
