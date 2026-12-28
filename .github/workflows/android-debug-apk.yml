@@ -24,15 +24,64 @@ jobs:
           distribution: temurin
           java-version: 21
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          cmdline-tools-version: 15859902
+          packages: platform-tools platforms;android-36 build-tools;36.0.0
+          accept-android-sdk-licenses: true
       - name: Install Capacitor dependencies
         run: npm install
       - name: Generate native Android wrapper if absent
         run: npx cap add android
       - name: Apply icon and landscape orientation
         run: |
-          cp -r store/android-res/. android/app/src/main/res/
+          if [ -d store/android-res ]; then
+            cp -r store/android-res/. android/app/src/main/res/
+          else
+            echo "store/android-res not found; keeping Capacitor-generated Android resources"
+          fi
           sed -i 's/<activity/<activity android:screenOrientation="sensorLandscape"/' android/app/src/main/AndroidManifest.xml
+      - name: Prepare web assets for Capacitor
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+
+          const copy = (source, destination, required = true) => {
+            if (!fs.existsSync(source)) {
+              if (required) throw new Error(`Required web asset not found: ${source}`);
+              console.warn(`Optional web asset not found: ${source}`);
+              return;
+            }
+            fs.mkdirSync(path.dirname(destination), { recursive: true });
+            fs.copyFileSync(source, destination);
+          };
+
+          copy('index.html', 'android-web/index.html');
+          for (const file of ['tailwind.js', 'three.min.js', 'GLTFLoader.js']) {
+            copy(file, `android-web/vendor/${file}`);
+          }
+          for (const file of [
+            'visual.js',
+            'visual-ui.js',
+            'visual-monsters.js',
+            'visual-chars.js',
+            'visual-furniture.js',
+            'visual-audio.js',
+            'visual-arena.js',
+            'play-polish.js',
+          ]) {
+            copy(file, `android-web/js/${file}`);
+          }
+
+          const manifest = require('./asset-manifest.json');
+          for (const asset of manifest.assets) {
+            copy(path.basename(asset.file), path.join('android-web', asset.file), false);
+          }
+          for (const file of fs.readdirSync('.').filter((name) => name.endsWith('.glb'))) {
+            copy(file, path.join('android-web/assets/models', file));
+          }
+          NODE
       - name: Sync web assets into Android
         run: npx cap sync android
       - name: Build debug APK
