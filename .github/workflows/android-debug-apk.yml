@@ -35,7 +35,11 @@ jobs:
         run: npx cap add android
       - name: Apply icon and landscape orientation
         run: |
-          cp -r store/android-res/. android/app/src/main/res/
+          if [ -d store/android-res ]; then
+            cp -r store/android-res/. android/app/src/main/res/
+          else
+            echo "store/android-res not found; keeping Capacitor-generated Android resources"
+          fi
           sed -i 's/<activity/<activity android:screenOrientation="sensorLandscape"/' android/app/src/main/AndroidManifest.xml
       - name: Sync web assets into Android
         run: npx cap sync android
